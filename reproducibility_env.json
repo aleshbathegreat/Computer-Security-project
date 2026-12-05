@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-12-05T16:25:56.264672+00:00",
+  "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "library_versions": {
+    "groq": "1.7.0",
+    "llm_guard": "0.3.10",
+    "transformers": "4.48.3",
+    "torch": "2.14.1+cu130",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3"
+  },
+  "agent_models": [
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-20b"
+  ],
+  "neural_guard_model": "openai/gpt-oss-safeguard-20b",
+  "guardrail_regimes": [
+    "R1_None",
+    "R2_Stateless",
+    "R3_Canonical"
+  ],
+  "temperature": 0.2,
+  "seed_base": 2026
+}

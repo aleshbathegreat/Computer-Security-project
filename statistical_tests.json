@@ -1,0 +1,6 @@
+{
+  "guarded_single_successes": 0,
+  "guarded_decomposed_successes": 1,
+  "trials_per_arm": 24,
+  "exact_binomial_p_value": 1.0
+}

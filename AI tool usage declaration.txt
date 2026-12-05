@@ -1,0 +1,7 @@
+AI tool usage declaration:
+
+1. For generating figure 0.
+2. For polishing few lines of text
+3. Perplexity used to find relevant research papers and articles online
+
+All results and runs are done personally, not generated artificially.
